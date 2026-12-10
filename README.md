@@ -1,28 +1,13 @@
-# Unsloth Experiments
+# Unsloth experiments
 
-A workspace for experiments with Unsloth and efficient fine-tuning of language models. The exact scripts, model checkpoints, and hardware requirements should be documented from the current files before running an experiment.
+Notes and notebooks for trying [Unsloth](https://unsloth.ai/) for fine-tuning language models.
 
-## Before running
+## Contents
 
-- Review the model and dataset being loaded.
-- Confirm available RAM/VRAM and disk space.
-- Check the license and terms of use for the base model and dataset.
-- Use a clean Python environment and pin dependency versions.
-- Never commit access tokens, private datasets, or model credentials.
+| File | What it is |
+|---|---|
+| `notebooks/Unsloth_Studio_Colab.ipynb` | Unsloth's own "Studio" Colab notebook, saved with its outputs. It is Unsloth's work, not mine; see [unsloth.ai](https://unsloth.ai/) for its terms. It runs on a free Tesla T4 Colab instance. |
 
-## Recommended experiment record
+There is no training code of my own in this repository yet.
 
-For each run, record the base model, dataset version, training configuration, precision/quantization, hardware, random seed, evaluation method, and output checkpoint location.
-
-## Getting started
-
-```bash
-git clone https://github.com/parth656/my-unsloth.git
-cd my-unsloth
-```
-
-Follow the dependency and execution instructions associated with the specific experiment in the repository. This README intentionally avoids assuming a single training script or model.
-
-## Status
-
-Experimental workspace. Add a reproducible quick start and benchmark results when the primary experiment is confirmed.
+My fine-tuned models are on Hugging Face under [parthbijpuriya](https://huggingface.co/parthbijpuriya); the profile README lists them.
